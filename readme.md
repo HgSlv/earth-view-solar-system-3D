@@ -1,29 +1,33 @@
 # Solar System Explorer
 
-Hey there! Welcome to the Solar System Explorer - a cool 3D journey through our solar system made with Three.js. This project lets you spin around the Earth and gawk at the other planets moving around the Sun. We've got some neat textures, nifty animations, and it's all from our home planet's POV.
+An interactive 3D solar system seen from Earth, built with Three.js, TypeScript and Vite.
 
-Big shoutout to the folks over at [SuboptimalEng's three-js-games](https://github.com/SuboptimalEng/three-js-games.git) for their awesome Three.js example.
+**[Open the live demo](https://hgslv.github.io/earth-view-solar-system-3D/)**
 
-Earth has company too: the Moon (true distance, tidally locked) plus the ISS and Hubble, with their models scaled up so you can spot them. Scroll to zoom in on them, or out to find the Moon.
+![Earth surrounded by its active satellites](docs/screenshot.png)
 
-Around them swarm all ~17,000 active satellites (blue: low orbit, green: medium, orange: geostationary), from a [CelesTrak](https://celestrak.org) snapshot. Refresh it with `node scripts/update-satellites.mjs`.
+- **Satellites:** about 17,000 active satellites from a [CelesTrak](https://celestrak.org) snapshot, coloured by orbit (blue: low, green: medium, orange: geostationary).
+- **Moon, ISS and Hubble:** the Moon is at its true distance and tidally locked. The ISS and Hubble models are scaled up so you can spot them.
+- **Planets:** elliptical orbits and axial tilt.
 
-The Moon texture is from [Solar System Scope](https://www.solarsystemscope.com/textures/) (CC BY 4.0).
+Drag to orbit. Scroll to zoom in on the satellites, or out to find the Moon.
 
-## Getting Started
+## Getting started
 
-To get this baby up and running on your machine, you'll need Node.js installed. Grab it, then run these commands:
+You need Node.js.
 
 ```bash
-# Install dependencies first
 npm install
-
-# To start seeing planets
-npm run dev
-
-# Ready to go live? Build it!
-npm run build
+npm run dev      # start the dev server
+npm run build    # build for production
 ```
+
+Refresh the satellite snapshot with `node scripts/update-satellites.mjs`.
+
+## Credits
+
+- Based on the solar-system example in [SuboptimalEng's three-js-games](https://github.com/SuboptimalEng/three-js-games), which the Earth, Mars and Venus textures also come from.
+- The Moon, Sun, Mercury and stars textures are from [Solar System Scope](https://www.solarsystemscope.com/textures/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## License
 
